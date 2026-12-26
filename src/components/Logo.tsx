@@ -17,7 +17,7 @@ export function Logo({ org, size = 'sm' }: LogoProps) {
     return (
       <div className={`logo logo--${size} logo--image`}>
         <img
-          src={org.logo ?? ''}
+          src={org.logo ? `${import.meta.env.BASE_URL}${org.logo.replace(/^\//, '')}` : ''}
           alt=""
           loading="lazy"
           draggable={false}
