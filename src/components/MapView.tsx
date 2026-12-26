@@ -208,7 +208,7 @@ function viewMargin(isDesktop: boolean): Margin {
   return isDesktop ? [48, 440, 40, 48] : [48, 28, 28, 28];
 }
 
-function copyrightsPositionForViewport(): 'bottom left' | 'top right' {
+function attributionPositionForViewport(): 'bottom left' | 'top right' {
   return window.innerWidth >= 900 ? 'bottom left' : 'top right';
 }
 
@@ -294,13 +294,15 @@ export function MapView({ orgs, selectedOrgId, selectedBranch, focus, onSelectOr
           zoomRange: { min: MAP_MIN_ZOOM, max: MAP_MAX_ZOOM },
           behaviors: ['drag', 'scrollZoom', 'dblClick', 'pinchZoom', 'oneFingerZoom', 'magnifier'],
           worldOptions: { cycledX: true, cycledY: false },
-          copyrightsPosition: copyrightsPositionForViewport(),
+          copyrightsPosition: attributionPositionForViewport(),
+          distributionPosition: attributionPositionForViewport(),
         });
         map = instance;
         mapRef.current = instance;
 
         syncCopyrightsPosition = () => {
-          instance.update({ copyrightsPosition: copyrightsPositionForViewport() });
+          const position = attributionPositionForViewport();
+          instance.update({ copyrightsPosition: position, distributionPosition: position });
         };
         window.addEventListener('resize', syncCopyrightsPosition);
 
