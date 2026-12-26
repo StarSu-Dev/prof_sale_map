@@ -208,6 +208,10 @@ function viewMargin(isDesktop: boolean): Margin {
   return isDesktop ? [48, 440, 40, 48] : [48, 28, 28, 28];
 }
 
+function copyrightsPositionForViewport(): 'bottom left' | 'top right' {
+  return window.innerWidth >= 900 ? 'bottom left' : 'top right';
+}
+
 function fitToBounds(
   target: YMapInstance,
   bounds: LngLatBounds,
@@ -273,6 +277,7 @@ export function MapView({ orgs, selectedOrgId, selectedBranch, focus, onSelectOr
 
     let cancelled = false;
     let map: YMapInstance | null = null;
+    let syncCopyrightsPosition: (() => void) | null = null;
     setStatus('loading');
 
     const init = async () => {
@@ -289,10 +294,15 @@ export function MapView({ orgs, selectedOrgId, selectedBranch, focus, onSelectOr
           zoomRange: { min: MAP_MIN_ZOOM, max: MAP_MAX_ZOOM },
           behaviors: ['drag', 'scrollZoom', 'dblClick', 'pinchZoom', 'oneFingerZoom', 'magnifier'],
           worldOptions: { cycledX: true, cycledY: false },
-          copyrightsPosition: 'bottom left',
+          copyrightsPosition: copyrightsPositionForViewport(),
         });
         map = instance;
         mapRef.current = instance;
+
+        syncCopyrightsPosition = () => {
+          instance.update({ copyrightsPosition: copyrightsPositionForViewport() });
+        };
+        window.addEventListener('resize', syncCopyrightsPosition);
 
         instance.addChild(new ymaps.YMapDefaultSchemeLayer({}));
         instance.addChild(new ymaps.YMapFeatureDataSource({ id: MARKER_SOURCE }));
@@ -350,6 +360,10 @@ export function MapView({ orgs, selectedOrgId, selectedBranch, focus, onSelectOr
 
     return () => {
       cancelled = true;
+      if (syncCopyrightsPosition) {
+        window.removeEventListener('resize', syncCopyrightsPosition);
+        syncCopyrightsPosition = null;
+      }
       clustererRef.current = null;
       map?.destroy();
       map = null;
