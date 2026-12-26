@@ -1,0 +1,90 @@
+[
+  {
+    "orgId": "park-otel-zvezdnyy",
+    "match": "Савватеев",
+    "lat": 52.442211,
+    "lon": 103.739311,
+    "precision": "landmark",
+    "note": "OSM: Звездный т/б (Савватеевский тракт)"
+  },
+  {
+    "orgId": "park-otel-kitoy",
+    "match": "Тальяны",
+    "lat": 52.446012,
+    "lon": 103.621379,
+    "precision": "landmark",
+    "note": "OSM: Китой (chalet) на трассе Ангарск–Тальяны, координаты приблизительные"
+  },
+  {
+    "orgId": "eko-centr-talovskoe",
+    "match": "Бугульдейка",
+    "lat": 52.705,
+    "lon": 106.075,
+    "precision": "landmark",
+    "note": "Приблизительно: 18 км по автодороге Косая Степь — Бугульдейка"
+  },
+  {
+    "orgId": "sanatorii-elektra",
+    "match": "43 км",
+    "lat": 52.02891,
+    "lon": 104.63471,
+    "precision": "landmark",
+    "note": "OSM: Санаторий Электра"
+  },
+  {
+    "orgId": "park-otel-burduguz",
+    "match": "Лесная",
+    "lat": 52.057204,
+    "lon": 104.602285,
+    "precision": "landmark",
+    "note": "OSM: Парк-отель Бурдугуз"
+  },
+  {
+    "orgId": "pansionat-energetik",
+    "match": "Центральная",
+    "lat": 51.696135,
+    "lon": 101.668046,
+    "precision": "landmark",
+    "note": "OSM: Пансионат Энергетик (Ниловка)"
+  },
+  {
+    "orgId": "kottedzhnyy-gorodok-rus",
+    "match": "Красный ключ",
+    "lat": 51.513682,
+    "lon": 104.121259,
+    "precision": "landmark",
+    "note": "OSM: Русь (hotel), мкр. Красный Ключ"
+  },
+  {
+    "orgId": "otel-grand-baykal",
+    "match": "Красный Ключ",
+    "lat": 51.5142,
+    "lon": 104.1222,
+    "precision": "landmark",
+    "note": "мкр. Красный Ключ, 91 — координаты приблизительные"
+  },
+  {
+    "orgId": "park-otel-sobolinka",
+    "match": "Красный ключ",
+    "lat": 51.513912,
+    "lon": 104.121853,
+    "precision": "landmark",
+    "note": "OSM: Соболинка (hotel)"
+  },
+  {
+    "orgId": "gostinichnyy-kompleks-baikal-best-edelweis",
+    "match": "Красный ключ",
+    "lat": 51.5132,
+    "lon": 104.1231,
+    "precision": "landmark",
+    "note": "мкр. Красный Ключ, 66/1 — координаты приблизительные"
+  },
+  {
+    "orgId": "ooo-planeta-koleso-obozreniya",
+    "match": "Конный",
+    "lat": 52.269627,
+    "lon": 104.277921,
+    "precision": "landmark",
+    "note": "OSM: Колесо обозрения (остров Конный)"
+  }
+]
