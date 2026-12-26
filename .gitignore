@@ -4,3 +4,6 @@ dist
 *.log
 .DS_Store
 data/parsed-preview.json
+.env
+.env.*
+!.env.example

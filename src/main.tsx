@@ -1,5 +1,4 @@
 import '@fontsource-variable/manrope';
-import 'leaflet/dist/leaflet.css';
 import './styles.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
