@@ -173,6 +173,7 @@ public/
 - [Сопровождение и конфигурация](docs/12-maintenance-and-configuration.md) — ПСМ.12
 - [Глоссарий](docs/13-glossary.md) — ПСМ.13
 - [Нормативные ссылки и соответствие](docs/14-normative-references-and-compliance.md) — ПСМ.14
+- [Презентация проекта (Word)](docs/prof-sale-map-presentation.docx) — обзор для презентации
 
 ## Планы
 
