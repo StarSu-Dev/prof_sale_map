@@ -28,7 +28,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Откройте http://127.0.0.1:5173/.
+Откройте http://localhost:5173/ (для работы карты в Referer ключа должен быть указан домен `localhost`; адрес `127.0.0.1` не подойдёт).
 
 Сборка и предпросмотр продакшена:
 
@@ -153,6 +153,26 @@ src/
 public/
   logos/                  логотипы организаций
 ```
+
+## Техническая документация
+
+Комплект документов по ГОСТ 34, ЕСПД (ГОСТ 19) и ISO находится в каталоге [`docs/`](docs/README.md).
+
+- [Реестр документации и общие положения](docs/README.md) — ПСМ.00
+- [Техническое задание](docs/01-technical-requirements.md) — ПСМ.01
+- [Архитектурное описание](docs/02-architecture.md) — ПСМ.02
+- [Описание программы](docs/03-program-description.md) — ПСМ.03
+- [Модель данных и форматы](docs/04-data-model-and-formats.md) — ПСМ.04
+- [Алгоритмы обработки данных](docs/05-data-processing-algorithms.md) — ПСМ.05
+- [Программа и методика испытаний](docs/06-test-program-and-methodology.md) — ПСМ.06
+- [Руководство пользователя](docs/07-user-guide.md) — ПСМ.07
+- [Руководство администратора](docs/08-administrator-guide.md) — ПСМ.08
+- [Информационная безопасность](docs/09-information-security.md) — ПСМ.09
+- [Качество и надёжность](docs/10-quality-and-reliability.md) — ПСМ.10
+- [Доступность и локализация](docs/11-accessibility-and-localization.md) — ПСМ.11
+- [Сопровождение и конфигурация](docs/12-maintenance-and-configuration.md) — ПСМ.12
+- [Глоссарий](docs/13-glossary.md) — ПСМ.13
+- [Нормативные ссылки и соответствие](docs/14-normative-references-and-compliance.md) — ПСМ.14
 
 ## Планы
 
